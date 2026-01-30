@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset
+fake_reviews_dataset.csv
+
+# Models
+*.pth
+*.pt
+
+# Jupyter Checkpoints
+.ipynb_checkpoints
